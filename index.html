@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChartAI - Professional Chart Analysis & Market Intelligence</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-chart-line"></i>
+                <span>ChartAI</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#charts">Charts</a></li>
+                <li><a href="#calendar">Calendar</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#analysis">AI Analysis</a></li>
+            </ul>
+            <div class="theme-toggle">
+                <i class="fas fa-moon" id="themeToggle"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>AI-Powered Chart Analysis</h1>
+            <p>Real-time market intelligence, intelligent analysis, and professional insights</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="document.getElementById('charts').scrollIntoView({behavior: 'smooth'})">Explore Charts</button>
+                <button class="btn btn-secondary" onclick="document.getElementById('analysis').scrollIntoView({behavior: 'smooth'})">View Analysis</button>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-card">
+                <i class="fas fa-chart-area"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Charts Section -->
+    <section id="charts" class="charts-section">
+        <div class="container">
+            <h2>Interactive Chart Analysis</h2>
+            <p class="section-subtitle">Visualize market trends with advanced charting tools</p>
+            
+            <div class="charts-grid">
+                <!-- Line Chart -->
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3>Stock Price Trend</h3>
+                        <span class="chart-label">7-Day Analysis</span>
+                    </div>
+                    <canvas id="lineChart"></canvas>
+                    <div class="chart-info">
+                        <p><strong>Current Trend:</strong> <span class="trend-up">↑ Bullish</span></p>
+                    </div>
+                </div>
+
+                <!-- Bar Chart -->
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3>Volume Analysis</h3>
+                        <span class="chart-label">Daily Volume</span>
+                    </div>
+                    <canvas id="barChart"></canvas>
+                    <div class="chart-info">
+                        <p><strong>Avg Volume:</strong> <span class="value">2.5M</span></p>
+                    </div>
+                </div>
+
+                <!-- Doughnut Chart -->
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3>Portfolio Distribution</h3>
+                        <span class="chart-label">Asset Allocation</span>
+                    </div>
+                    <canvas id="doughnutChart"></canvas>
+                    <div class="chart-info">
+                        <p><strong>Diversification:</strong> <span class="value">High</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calendar Section -->
+    <section id="calendar" class="calendar-section">
+        <div class="container">
+            <h2>Market Events Calendar</h2>
+            <p class="section-subtitle">Never miss important market dates and economic events</p>
+            
+            <div class="calendar-wrapper">
+                <div class="calendar-control">
+                    <button id="prevMonth" class="btn-icon"><i class="fas fa-chevron-left"></i></button>
+                    <h3 id="monthYear"></h3>
+                    <button id="nextMonth" class="btn-icon"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div id="calendar" class="calendar-grid"></div>
+            </div>
+
+            <div class="upcoming-events">
+                <h3>Upcoming Events</h3>
+                <div id="eventsList" class="events-list">
+                    <!-- Events will be populated here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="news-section">
+        <div class="container">
+            <h2>Market News & Updates</h2>
+            <p class="section-subtitle">Stay informed with latest market developments</p>
+            
+            <div class="news-filter">
+                <button class="filter-btn active" data-filter="all">All News</button>
+                <button class="filter-btn" data-filter="stocks">Stocks</button>
+                <button class="filter-btn" data-filter="crypto">Crypto</button>
+                <button class="filter-btn" data-filter="forex">Forex</button>
+            </div>
+
+            <div id="newsFeed" class="news-grid">
+                <!-- News items will be populated here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Analysis Section -->
+    <section id="analysis" class="analysis-section">
+        <div class="container">
+            <h2>AI-Powered Analysis</h2>
+            <p class="section-subtitle">Machine learning insights for better decision making</p>
+            
+            <div class="analysis-grid">
+                <div class="analysis-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>Predictive Analytics</h3>
+                    <p>AI models trained on historical data to predict market movements with 87% accuracy</p>
+                    <div class="stat">87%</div>
+                </div>
+                <div class="analysis-card">
+                    <i class="fas fa-signal"></i>
+                    <h3>Trend Recognition</h3>
+                    <p>Automatic detection of bullish and bearish patterns in real-time</p>
+                    <div class="stat">Real-time</div>
+                </div>
+                <div class="analysis-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Risk Assessment</h3>
+                    <p>Evaluate portfolio risk and receive personalized recommendations</p>
+                    <div class="stat">Advanced</div>
+                </div>
+                <div class="analysis-card">
+                    <i class="fas fa-bell"></i>
+                    <h3>Smart Alerts</h3>
+                    <p>Get notified instantly when AI detects significant market opportunities</p>
+                    <div class="stat">Instant</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>ChartAI</h4>
+                    <p>Professional chart analysis and market intelligence platform powered by AI</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Features</h4>
+                    <ul>
+                        <li><a href="#charts">Chart Analysis</a></li>
+                        <li><a href="#calendar">Market Calendar</a></li>
+                        <li><a href="#news">News Feed</a></li>
+                        <li><a href="#analysis">AI Analysis</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ChartAI. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
